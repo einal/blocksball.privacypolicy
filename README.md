@@ -1,1 +1,1 @@
-# Block & Ball - Puzzle Privacy Policy
+# Blocks & Ball Privacy Policy
